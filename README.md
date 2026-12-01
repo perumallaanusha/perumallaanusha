@@ -7,12 +7,14 @@
 ---
 
 ## 🔧 Skills
-- Java
+- Data science
 - Python
 - SQL
 - HTML
 - CSS
 - Git & GitHub
+- Machine Learning
+- Artificial Intelligence
 
 ---
 
@@ -20,7 +22,6 @@
 🔹 Student Management System  
 🔹 Fastag System  
 🔹 JWT Spring Boot Demo  
-🔹 CodSoft Internship Tasks  
 
 ---
 
